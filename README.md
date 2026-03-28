@@ -1,6 +1,6 @@
 Hi, I'm Shreya Subhash! 👋
 
-I'm a student currently focusing on AI/ML and MATLAB Simulations.
+I'm a physics student currently focusing on AI/ML and MATLAB Simulations.
 
 * **Languages:** Python (Jupyter), MATLAB
 
