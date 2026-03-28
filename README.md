@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi, I'm Shreya Subhash! 👋
 
-<!--
-**shreyasubhash-2004/shreyasubhash-2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student currently focusing on AI/ML and MATLAB Simulations.
 
-Here are some ideas to get you started:
+* **Languages:** Python (Jupyter), MATLAB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 What I'm working on
+*  **AI/ML Class:** Implementing basic regression and classification models.
+*  **PBL:** A MATLAB simulation for formation of protostars from molecular clouds
+*  **Accretion Disk:** A MATLAB code studying the dynamics of accretion disks
+
+---
+*Note: My project repositories are currently private while under development*
